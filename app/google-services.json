@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "738190563272",
+    "project_id": "makeoverbox-23f06",
+    "storage_bucket": "makeoverbox-23f06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738190563272:android:d695284519fa445a5b52fd",
+        "android_client_info": {
+          "package_name": "com.example.makeoverbox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaGjMpsa5FCZNghkuQbl2jLaaoPVFXWlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dot_dark_screen1">#d1395c</color>
+    <color name="dot_dark_screen2">#1976d2</color>
+    <color name="dot_dark_screen3">#009688</color>
+
+    <!-- Dots active colors -->
+    <color name="dot_light_screen1">#f98da5</color>
+    <color name="dot_light_screen2">#8cf9fb</color>
+    <color name="dot_light_screen3">#80cbc4</color>
+    
+    <!-- Additional colors -->
+    <color name="light_gray">#E0E0E0</color>
+    <color name="red">#F44336</color>
+    
+    <!-- Salon-themed colors -->
+    <color name="salon_pink">#FF69B4</color>
+    <color name="salon_gold">#FFD700</color>
+    <color name="salon_brown">#8B4513</color>
+    <color name="salon_lavender">#E6E6FA</color>
+    <color name="salon_soft_pink">#FFB6C1</color>
+</resources>

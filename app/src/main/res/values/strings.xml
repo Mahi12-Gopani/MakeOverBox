@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MakeoverBox</string>
+    
+    <!-- Onboarding strings -->
+    <string name="title_screen1">Beauty at Your Doorstep</string>
+    <string name="description_screen1">Experience premium beauty services from the comfort of your home</string>
+    
+    <string name="title_screen2">Services Preview</string>
+    <string name="description_screen2">Discover our wide range of beauty services</string>
+    
+    <string name="title_screen3">Appointment Booking</string>
+    <string name="description_screen3">Book your appointment in just 3 simple steps with instant confirmation</string>
+    
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="start">Get Started</string>
+</resources>
